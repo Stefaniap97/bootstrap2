@@ -1,0 +1,215 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Bootstrap cinema</title> 
+    <!--CSS bootstrap-->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <!--Icon bootstrap-->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <!--styleC.css-->
+    <link rel="stylesheet" href="./styleC2.css">
+  </head>
+  <body class="bg-dark">
+
+<!--Navbar-->
+<nav class="navbar navbar-expand-lg bg-dark position-fixed top-0 w-100">
+  <div class="container-fluid">
+    <a class="navbar-brand text-white" href="#">Blog Cinema</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse text-white" id="navbarSupportedContent">
+      <ul class="navbar-nav mx-auto mb-2 mb-lg-0 text-white">
+        <li class="nav-item">
+          <a class="nav-link active text-white" aria-current="page" href="#">Home</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link text-white" href="#">Chi siamo</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link text-white" href="#">Contatti</a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!--Header-->
+<header class="container-fluid">
+ <div class="row vh-100 justify-content-center align-items-center">
+    <div class="col-12">
+        <h1 class="text-white text-center">Blog Cinema</h1>
+    </div>
+ </div>
+</header>
+
+<!--Card-->
+<section class="container">
+    <div class="row justify-content-center mt-4">
+        <div class="col-12 text-white text-center">
+            <h2>Film</h2>
+        </div>
+        <div class="col-12 col-md-3 d-flex justify-content-center">
+         <div class="card bg-dark text-white" style="width: 18rem;">
+          <a href="https://www.rottentomatoes.com/m/fight_club">
+            <img src="./fightclub.jpg" class="card-img-top" alt="Fight club">
+        </a>
+          <div class="card-body">
+          <h5 class="card-title">Fight Club</h5>
+          <p class="card-text">Distopico e satirico, critica ferocemente consumismo e alienazione moderna.</p>
+          </div>
+          </div>
+        </div>
+        <div class="col-12 col-md-3 d-flex justify-content-center">
+         <div class="card bg-dark text-white" style="width: 18rem;">
+            <a href="https://www.rottentomatoes.com/m/night_at_the_museum">
+            <img src="./nottealmuseo.jpg" class="card-img-top" alt="Una notte al museo">
+          </a>
+          <div class="card-body">
+          <h5 class="card-title">Una notte al museo</h5>
+          <p class="card-text"> Commedia con effetti speciali e un ritmo fenetico tra caos, dinosauri e personaggi storici da gestire.</p>
+          </div>
+          </div>
+        </div><div class="col-12 col-md-3 d-flex justify-content-center">
+         <div class="card bg-dark text-white" style="width: 18rem;">
+          <a href="https://www.rottentomatoes.com/m/luca_2021">
+            <img src="./luca.jpg" class="card-img-top" alt="Luca">
+          </a>
+          <div class="card-body">
+          <h5 class="card-title">Luca</h5>
+          <p class="card-text">Cartone animato che celebra l'amicizia e l'accettazione del diverso con una storia semplice ma emozionante.</p>
+          </div>
+          </div>
+        </div>
+    </div>
+</section>
+
+<!--Carousel-->
+<section class="container w-25 h-25 mb-5 mt-5">
+<div id="carouselExample" class="carousel slide">
+  <div class="carousel-inner">
+    <div class="carousel-item active">
+      <img src="./diavolovesteprada.jpeg" class="d-block w-100" alt="Il diavolo veste Prada">
+    </div>
+    <div class="carousel-item">
+      <img src="./cimetempestose.jpg" class="d-block w-100" alt="Cime Tempestose">
+    </div>
+    <div class="carousel-item">
+      <img src="./MartySupreme.jpg" class="d-block w-100" alt="Marty Supreme">
+    </div>
+  </div>
+  <button class="carousel-control-prev" type="button" data-bs-target="#carouselExample" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Previous</span>
+  </button>
+  <button class="carousel-control-next" type="button" data-bs-target="#carouselExample" data-bs-slide="next">
+    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Next</span>
+  </button>
+</div>
+</section>
+
+<!--Accordion-->
+<section>
+<div class="accordion" id="accordionExample">
+  <div class="accordion-item">
+    <h2 class="accordion-header">
+      <button class="accordion-button collapsed bg-white text-black" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne" aria-expanded="false" aria-controls="collapseOne">
+        <strong>Le vostre recensioni contengono spoiler?</strong>
+      </button>
+    </h2>
+    <div id="collapseOne" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+      <div class="accordion-body">
+        <p>Risulta quasi impossibile per un blog che fa prettamente recensioni su dei film, non fare delle anticipazioni della trama del film. In definitiva, nel caso sia inevitabile lo spoiler la redazione metterà un avviso all’interno dell’articolo.</p> 
+    </div>
+  </div>
+  <div class="accordion-item">
+    <h2 class="accordion-header">
+      <button class="accordion-button collapsed bg-white text-black" type="button" data-bs-toggle="collapse" data-bs-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo">
+        <strong>Recensite solo film al cinema o anche serie tv in streaming?</strong>
+      </button>
+    </h2>
+    <div id="collapseTwo" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+      <div class="accordion-body">
+        <p>Recensiamo solo film in uscita al cinema, ma anche su piattaforme streaming.</p> 
+      </div>
+    </div>
+  </div>
+  <div class="accordion-item">
+    <h2 class="accordion-header">
+      <button class="accordion-button collapsed bg-white text-black" type="button" data-bs-toggle="collapse" data-bs-target="#collapseThree" aria-expanded="false" aria-controls="collapseThree">
+        <strong>Posso scrivere un articolo o una recensione come ospite?</strong>
+      </button>
+    </h2>
+    <div id="collapseThree" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+      <div class="accordion-body">
+        <p>Certamente! Basta scrivere al nostro indirizzo mail, valuteremo la tua recensione!</p>
+      </div>
+    </div>
+    </div>
+    </section>
+
+    <!--Form-->
+<section class="container d-flex justify-content-center mt-4">
+    <div class="row bg-secondary justify-content-center w-50 rounded">
+        <div class="col-12 text-white ey-2 mt-2 text-center">
+        <h2>Lavora con noi</h2>
+        </div>
+        <div class="col-12">
+        <form>
+             <div class="mb-3 text-white">
+             <label for="exampleInputEmail1" class="form-label">Email</label>
+             <input type="email" class="form-control" id="exampleInputEmail1" aria-describedby="emailHelp">
+             <div id="emailHelp" class="form-text">We'll never share your email with anyone else.</div>
+             </div>
+             <div class="mb-3 text-white">
+             <label for="exampleInputPassword1" class="form-label">Password</label>
+             <input type="password" class="form-control" id="exampleInputPassword1">
+             </div>
+             <div class="mb-3 form-check text-white">
+             <input type="checkbox" class="form-check-input" id="exampleCheck1">
+             <label class="form-check-label" for="exampleCheck1">Check me out</label>
+             </div>
+             <button type="button" class="btn btn-outline-warning mb-3" data-bs-toggle="modal" data-bs-target="#exampleModal">Invia</button>
+        </form>
+        </div>
+    </div>
+</section>
+
+    <!--Footer-->
+<footer class="container-fluid">
+    <div class="row text-white bg-secondary justify-content-around footer-custom mt-5 align-items-center">
+        <div class="col-12 col-md-3 d-flex justify-content-center mt-2">
+            <ul>
+                <li>P.IVA: 78763274739</li>
+                <li>Autore: Peluso Stefania</li>
+                <li><i class="bi bi-facebook"></i></li>
+            </ul>
+        </div>
+    </div>
+</footer>
+
+<!-- Modale -->
+<div class="modal fade" id="exampleModal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+  <div class="modal-dialog">
+    <div class="modal-content bg-dark text-white">
+      <div class="modal-header">
+        <h1 class="modal-title fs-5" id="exampleModalLabel">Grazie per averci contattato! </h1>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body">
+        Lorem ipsum dolor sit amet, consectetur adipisicing elit. Eius veniam modi explicabo ipsam iure, dolor, voluptatum aliquam fugiat unde ab enim, consequatur aut hic id repellendus beatae accusantium perferendis pariatur!
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-outline-light" data-bs-dismiss="modal">Close</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+    <!--Js bootstrap-->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+  </body>
+</html>
